@@ -49,3 +49,6 @@ var removeElement = function(nums, val) {
     return filter_nums.length;
 };
 console.log(removeElement(nums, val))
+
+
+
