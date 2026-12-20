@@ -22,7 +22,11 @@ console.log(pessoas_nome);
 const pessoas_semnome = pessoas.map(obj => (({idade: obj.idade})));
 console.log(pessoas_semnome);
 
-const pessoas_id = pessoas.map((obj, indice) => ({nome: obj.nome, idade:obj.idade, id:indice}));
+const pessoas_id = pessoas.map((obj, indice) => {
+    const newobj = {...obj};
+    newobj.id = indice + 1;
+    return newobj;
+})
 console.log(pessoas_id);
 
 //leetcode probleam
